@@ -75,19 +75,19 @@ def analyze_image_with_qwen(image_path, model_name="qwen3-vl:4b"):
 
 
 if __name__ == "__main__":
-    # model = "qwen3:4b"
-    # prompt = "天源路的平均拥堵率为0.125，平均通行效率为0.74，畅通时长占比为0.27，缓行时长占比为0.125"
-    #
-    # print(f"正在调用本地模型 {model} ...")
-    # result = chat_with_ollama(model, prompt)
-    # print("-" * 30)
-    # print(result)
-    # print("-" * 30)
+    model = "qwen3:4b"
+    prompt = "天源路的平均拥堵率为0.125，平均通行效率为0.74，畅通时长占比为0.27，缓行时长占比为0.125"
 
-    img_file = "../save_figs/congested_counts.png"  # 替换为你的图片
-    # 如果 pull 失败，请改为 "qwen2.5-vl:7b" 或 "llava"
-    model_to_use = "qwen3-vl:4b"
-
-    print(f"正在使用 {model_to_use} 识别图片...")
-    result = analyze_image_with_qwen(img_file, model_to_use)
+    print(f"正在调用本地模型 {model} ...")
+    result = chat_with_ollama(model, prompt)
+    print("-" * 30)
     print(result)
+    print("-" * 30)
+
+    # img_file = "../save_figs/congested_counts.png"  # 替换为你的图片
+    # # 如果 pull 失败，请改为 "qwen2.5-vl:7b" 或 "llava"
+    # model_to_use = "qwen3-vl:4b"
+    #
+    # print(f"正在使用 {model_to_use} 识别图片...")
+    # result = analyze_image_with_qwen(img_file, model_to_use)
+    # print(result)
