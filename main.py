@@ -28,7 +28,7 @@ app.mount("/images", StaticFiles(directory=UPLOAD_DIR), name="images")
 # cors跨域中间件
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "https://859707243.xyz:21357", "https://192.168.1.86:8086"],
+    allow_origins=["http://localhost:8086", "https://859707243.xyz:21357", "http://192.168.1.86:8086"],
     # 允许访问的源，开发允许所有，生产环境需要指定。
     allow_credentials=True,  # 允许携带cookie
     allow_methods=["*"],  # 允许所有请求方法
