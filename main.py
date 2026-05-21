@@ -89,11 +89,7 @@ def get_continuous_periods(df, start_hour, end_hour, target_status):
 
 @app.get("/")
 async def root():
-    return FileResponse(
-        path=r"F:\coreProjects\traffic_data_backend\docx\生成报告_天源路交通态势分析报告_2026-03-16.docx",
-        filename=f"生成报告_天源路交通态势分析报告.docx",
-        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-    )
+    return "hello world"
 
 
 @app.get("/report")
